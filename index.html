@@ -263,8 +263,8 @@
 <body>
 
   <nav class="navbar navbar-expand-md fixedsticky fixedtop sticky-top">
-    <a class="navbar-brand" href="https://th.bing.com/th/id/OIG1.8X7n6MzJ1J08TsTsnnxk?pid=ImgGn" target="_blank">
-      <img src="https://th.bing.com/th/id/OIG1.8X7n6MzJ1J08TsTsnnxk?pid=ImgGn" width="70" height="70">
+    <a class="navbar-brand" href="https://th.bing.com/th/id/OIG1.8X7n6MzJ1J08TsTsnnxk?pid=ImgGn" target="_blank" rel="noopener noreferrer">
+      <img src="https://th.bing.com/th/id/OIG1.8X7n6MzJ1J08TsTsnnxk?pid=ImgGn" width="70" height="70" alt="Foodify illustration">
     </a>
     <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive">
       <span class="navbar-toggler-icon"></span>
@@ -279,16 +279,16 @@
           <a class="nav-link" href="gallery.html">Snaps</a>
         </li>
         <li class="nav-item active">
-          <a class="nav-link" href="restaurants.html" target="_blank">Hotels</a>
+          <a class="nav-link" href="restaurants.html" target="_blank" rel="noopener noreferrer">Hotels</a>
         </li>
         <li class="nav-item active">
-          <a class="nav-link" href="cities.html" target="_blank">Cities</a>
+          <a class="nav-link" href="cities.html" target="_blank" rel="noopener noreferrer">Cities</a>
         </li>
         <li class="nav-item active">
-          <a class="nav-link" href="about.html" target="_blank">About</a>
+          <a class="nav-link" href="about.html" target="_blank" rel="noopener noreferrer">About</a>
         </li>
         <li class="nav-item active">
-          <a class="nav-link" href="contact.html" target="_blank">Contact</a>
+          <a class="nav-link" href="contact.html" target="_blank" rel="noopener noreferrer">Contact</a>
         </li>
       </ul>
 
@@ -304,7 +304,8 @@
                 <label for="login-popup" class="popup-close-btn">Close</label>
               </div>
               <div class="popup-content">
-                <form action="">
+                <form id="demo-signup">
+<p>This is a portfolio demo. Do not enter real personal details or passwords.</p>
                   <ul>
                     <li>
                       <input type="text" placeholder="Name">
@@ -322,7 +323,7 @@
                         <input type="password" placeholder="Password">
                       </li>
                       <li>
-                        <button type="submit">Log in</button>
+                        <button type="submit">Preview sign-up</button><p id="signup-status" role="status"></p>
                       </li>
                     </ul>
                   </form>
@@ -351,10 +352,10 @@
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-md-8">
-           <form class="form-inline">
-              <input class="form-control mr-sm-2"  type="text" placeholder="Food / Restaurant">
+           <form class="form-inline" id="restaurant-search">
+              <input class="form-control mr-sm-2"  type="search" name="q" aria-label="Search restaurants" placeholder="Restaurant name">
         
-              <button class="btn btn-outline my-2 my-sm-0" type="submit">Search<a href="404.html"></a></button>
+              <button class="btn btn-outline my-2 my-sm-0" type="submit">Search</button>
            </form>
           <h3>Explore curated lists of top restaurants, cafes, pubs, and bars nearby, based on trends</h3>
         </div>
@@ -364,7 +365,7 @@
     <section class="container pt-3 mb-3">
       <div class="row align-items-center content">
       <div class="col-md-6 order-1  order-md-2">
-      <img class="img-fluid" src="https://th.bing.com/th/id/OIP.hJPawru4x0bRd4yGE_0DGAAAAA?rs=1&pid=ImgDetMain">
+      <img class="img-fluid" src="https://th.bing.com/th/id/OIP.hJPawru4x0bRd4yGE_0DGAAAAA?rs=1&pid=ImgDetMain" alt="Foodify illustration">
       </div>
       <div class="col-md-6 order-2 order-md-1">
       <div class="row" id="change-align">
@@ -380,7 +381,7 @@
   <section class="container pt-3 mb-3">
       <div class="row align-items-center content">
       <div class="col-md-6 order-1  order-md-2">
-      <img class="img-fluid" src="https://th.bing.com/th/id/OIP.Wb346Dz6tG4T9TTgekEAJwHaJF?rs=1&pid=ImgDetMain">
+      <img class="img-fluid" src="https://th.bing.com/th/id/OIP.Wb346Dz6tG4T9TTgekEAJwHaJF?rs=1&pid=ImgDetMain" alt="Foodify illustration">
       </div>
       <div class="col-md-6 order-2 order-md-1">
       <div class="row">
@@ -395,7 +396,7 @@
   <section class="container pt-3 mb-3">
       <div class="row align-items-center content">
       <div class="col-md-6 order-1  order-md-2">
-      <img class="img-fluid" src="https://th.bing.com/th/id/OIP.o-de9zlgrG-1UbcY6wpzdwHaH6?w=1300&h=1390&rs=1&pid=ImgDetMain">
+      <img class="img-fluid" src="https://th.bing.com/th/id/OIP.o-de9zlgrG-1UbcY6wpzdwHaH6?w=1300&h=1390&rs=1&pid=ImgDetMain" alt="Foodify illustration">
       </div>
       <div class="col-md-6 order-2 order-md-1">
       <div class="row" id="change-align">
@@ -409,7 +410,7 @@
 
   <div class="f">
     <span class="f-copy">Copyright &copy;  2020  Foodify 🍔</span>
-    <a style="text-decoration: none;color:white;float:right;" class="fa fa-instagram fa-3x social" href="http://www.instagram.com/kv_mohanish" target="_blank"></a>
+    <a style="text-decoration: none;color:white;float:right;" class="fa fa-instagram fa-3x social" href="http://www.instagram.com/kv_mohanish" target="_blank" rel="noopener noreferrer"></a>
   
   </div>
   
